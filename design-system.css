@@ -2,7 +2,7 @@
    JAVXDESIGN DESIGN SYSTEM v1.0
    Sistema de diseño basado en los estilos JavxDesign
    Proyecto: Jurex AI Laboral
-   Fecha: 2026-05-30
+   🄯 2026 — Liberado bajo Copyleft
    =====================================================
 
    Tabla de Contenidos:
@@ -1353,9 +1353,9 @@ h1, h2, h3, h4, h5, h6 {
    Pie de página sutil con separador.
    
    Uso:
-   <footer class="app-footer">
-       © 2026 JavxDesign. Todos los derechos reservados.
-   </footer>
+    <footer class="app-footer">
+        🄯 2026 JavxDesign. Liberado bajo Copyleft.
+    </footer>
    ------------------------------------------------- */
 .app-footer {
     text-align: center;
